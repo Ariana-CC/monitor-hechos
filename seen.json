@@ -29,6 +29,11 @@
    "t": "2026-11-12T08:37:31-05:00",
    "ticker": "MINSURI1"
   },
+  "BVL:https://documents.bvl.com.pe/hhii/A20032/20261201160601/HDI32MINSUR32202632FINAL.PDF": {
+   "fuente": "BVL",
+   "t": "2026-12-01T16:10:04-05:00",
+   "ticker": "MINSURI1"
+  },
   "BVL:https://documents.bvl.com.pe/hhii/B20003/20261029165801/CARTAB200039549520261029161100.PDF": {
    "fuente": "BVL",
    "t": "2026-10-29T17:06:25-05:00",
@@ -273,6 +278,11 @@
    "fuente": "SMV",
    "t": "2026-11-24T15:21:00-05:00",
    "ticker": "CVERDEC1"
+  },
+  "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={E06E33A2-0000-CF12-9C1F-F4662D072A01}": {
+   "fuente": "SMV",
+   "t": "2026-12-01T16:06:00-05:00",
+   "ticker": "MINSURI1"
   },
   "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={F079C5A1-0000-CC14-B470-4D04E9BF645C}": {
    "fuente": "SMV",
