@@ -5,7 +5,9 @@
   "SQM",
   "VAPORES"
  ],
- "fallas": {},
+ "fallas": {
+  "CMF": 1
+ },
  "fuentes_iniciadas": [
   "BVL",
   "CMF",
@@ -78,21 +80,6 @@
    "fuente": "BVL",
    "t": "2026-10-30T17:22:15-05:00",
    "ticker": "SCCO"
-  },
-  "BVL:https://documents.bvl.com.pe/hhii/CM0006/20261027143801/FCX261027323Q2026.PDF": {
-   "fuente": "BVL",
-   "t": "2026-10-27T14:45:26-05:00",
-   "ticker": "CVERDEC1"
-  },
-  "BVL:https://documents.bvl.com.pe/hhii/CM0006/20261027143801/FCX32261027323Q202632CARTA.DOCX": {
-   "fuente": "BVL",
-   "t": "2026-10-27T14:45:26-05:00",
-   "ticker": "CVERDEC1"
-  },
-  "BVL:https://documents.bvl.com.pe/hhii/CM0006/20261027154701/CICM00062026TI301.PDF": {
-   "fuente": "BVL",
-   "t": "2026-10-27T15:55:27-05:00",
-   "ticker": "CVERDEC1"
   },
   "BVL:https://documents.bvl.com.pe/hhii/CM0006/20261106141801/FCX323Q3220263210Q.PDF": {
    "fuente": "BVL",
@@ -189,11 +176,6 @@
    "t": "2026-11-05T16:01:00-05:00",
    "ticker": "SPCC"
   },
-  "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={00207FA1-0000-CE16-AD22-94E87A9B828F}": {
-   "fuente": "SMV",
-   "t": "2026-10-27T15:48:00-05:00",
-   "ticker": "CVERDEC1"
-  },
   "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={008F8EA1-0000-C12C-B0F4-AB25CBC13735}": {
    "fuente": "SMV",
    "t": "2026-10-30T15:43:00-05:00",
@@ -234,11 +216,6 @@
    "t": "2026-11-10T16:55:00-05:00",
    "ticker": "CVERDEC1"
   },
-  "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={90DF7EA1-0000-C512-882A-5BD3DC36C153}": {
-   "fuente": "SMV",
-   "t": "2026-10-27T14:38:00-05:00",
-   "ticker": "CVERDEC1"
-  },
   "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={90E18EA1-0000-C01C-9F94-D429E50C3CFF}": {
    "fuente": "SMV",
    "t": "2026-10-30T17:14:00-05:00",
@@ -253,11 +230,6 @@
    "fuente": "SMV",
    "t": "2026-10-29T16:59:00-05:00",
    "ticker": "BVN"
-  },
-  "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={A0DF7EA1-0000-CA10-ABAD-64DCA7A020C4}": {
-   "fuente": "SMV",
-   "t": "2026-10-27T14:38:00-05:00",
-   "ticker": "CVERDEC1"
   },
   "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={C04CB2A1-0000-CE12-8447-66D2418C7552}": {
    "fuente": "SMV",
