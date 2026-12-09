@@ -5,7 +5,9 @@
   "SQM",
   "VAPORES"
  ],
- "fallas": {},
+ "fallas": {
+  "CMF": 1
+ },
  "fuentes_iniciadas": [
   "BVL",
   "CMF",
@@ -33,21 +35,6 @@
    "fuente": "BVL",
    "t": "2026-12-01T16:10:04-05:00",
    "ticker": "MINSURI1"
-  },
-  "BVL:https://documents.bvl.com.pe/hhii/B20003/20261029165801/CARTAB200039549520261029161100.PDF": {
-   "fuente": "BVL",
-   "t": "2026-10-29T17:06:25-05:00",
-   "ticker": "BVN"
-  },
-  "BVL:https://documents.bvl.com.pe/hhii/B20003/20261029165901/CIB200032026TI301.PDF": {
-   "fuente": "BVL",
-   "t": "2026-10-29T17:06:25-05:00",
-   "ticker": "BVN"
-  },
-  "BVL:https://documents.bvl.com.pe/hhii/B20003/20261029193401/CIB200032026TC301.PDF": {
-   "fuente": "BVL",
-   "t": "2026-10-29T19:56:37-05:00",
-   "ticker": "BVN"
   },
   "BVL:https://documents.bvl.com.pe/hhii/B20003/20261030154301/HI32DIVIDENDOS32BONY32OCTUBRE322026.PDF": {
    "fuente": "BVL",
@@ -164,11 +151,6 @@
    "t": "2026-11-20T10:20:31.115566-05:00",
    "ticker": "VAPORES"
   },
-  "SMV:COMPAÑIA DE MINAS BUENAVENTURA S.A.A.:202610291658": {
-   "fuente": "SMV",
-   "t": "2026-10-29T16:58:00-05:00",
-   "ticker": "BVN"
-  },
   "SMV:SOUTHERN PERU COPPER CORPORATION, SUCURSAL DEL PERU:202611051601": {
    "fuente": "SMV",
    "t": "2026-11-05T16:01:00-05:00",
@@ -199,11 +181,6 @@
    "t": "2026-11-05T16:01:00-05:00",
    "ticker": "SPCC"
   },
-  "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={40AF89A1-0000-C717-9B94-748FF4969813}": {
-   "fuente": "SMV",
-   "t": "2026-10-29T16:58:00-05:00",
-   "ticker": "BVN"
-  },
   "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={7076C7A1-0000-C21D-A0BB-85330D3583DD}": {
    "fuente": "SMV",
    "t": "2026-11-10T16:55:00-05:00",
@@ -222,11 +199,6 @@
   "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={A0ADF0A1-0000-C113-83D4-EF1E416D5650}": {
    "fuente": "SMV",
    "t": "2026-11-18T17:00:00-05:00",
-   "ticker": "BVN"
-  },
-  "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={A0AF89A1-0000-CE1A-9146-0520AC902821}": {
-   "fuente": "SMV",
-   "t": "2026-10-29T16:59:00-05:00",
    "ticker": "BVN"
   },
   "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={C04CB2A1-0000-CE12-8447-66D2418C7552}": {
