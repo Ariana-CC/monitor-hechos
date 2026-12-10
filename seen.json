@@ -14,11 +14,6 @@
  ],
  "heartbeat": "2026-11-27T13:10:33.664889-05:00",
  "vistos": {
-  "BVL:https://documents.bvl.com.pe/hhii/A20032/20261030111301/CIA200322026TI301.PDF": {
-   "fuente": "BVL",
-   "t": "2026-10-30T11:21:56-05:00",
-   "ticker": "MINSURI1"
-  },
   "BVL:https://documents.bvl.com.pe/hhii/A20032/20261111170901/POSICION32MENSUAL32DE32DERIVADOS.PDF": {
    "fuente": "BVL",
    "t": "2026-11-11T17:17:17-05:00",
@@ -34,10 +29,10 @@
    "t": "2026-12-01T16:10:04-05:00",
    "ticker": "MINSURI1"
   },
-  "BVL:https://documents.bvl.com.pe/hhii/B20003/20261030154301/HI32DIVIDENDOS32BONY32OCTUBRE322026.PDF": {
+  "BVL:https://documents.bvl.com.pe/hhii/A20032/20261210152101/MINSUR32HDI32APORTES32SUBSIDIARIAS3210122026.PDF": {
    "fuente": "BVL",
-   "t": "2026-10-30T15:52:07-05:00",
-   "ticker": "BVN"
+   "t": "2026-12-10T15:26:48-05:00",
+   "ticker": "MINSURI1"
   },
   "BVL:https://documents.bvl.com.pe/hhii/B20003/20261110074001/INVESTOR32DAY322026.PDF": {
    "fuente": "BVL",
@@ -58,11 +53,6 @@
    "fuente": "BVL",
    "t": "2026-11-05T16:05:11-05:00",
    "ticker": "SPCC"
-  },
-  "BVL:https://documents.bvl.com.pe/hhii/B60052/20261030171401/CIB600522026TC301.PDF": {
-   "fuente": "BVL",
-   "t": "2026-10-30T17:22:15-05:00",
-   "ticker": "SCCO"
   },
   "BVL:https://documents.bvl.com.pe/hhii/CM0006/20261106141801/FCX323Q3220263210Q.PDF": {
    "fuente": "BVL",
@@ -154,15 +144,15 @@
    "t": "2026-11-05T16:01:00-05:00",
    "ticker": "SPCC"
   },
-  "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={008F8EA1-0000-C12C-B0F4-AB25CBC13735}": {
-   "fuente": "SMV",
-   "t": "2026-10-30T15:43:00-05:00",
-   "ticker": "BVN"
-  },
   "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={201A9EA1-0000-CF1B-9199-2632C5C1898F}": {
    "fuente": "SMV",
    "t": "2026-11-02T16:10:00-05:00",
    "ticker": "SPCC"
+  },
+  "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={209F61A2-0000-C11A-AF50-1F1634BD9E99}": {
+   "fuente": "SMV",
+   "t": "2026-12-10T15:21:00-05:00",
+   "ticker": "MINSURI1"
   },
   "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={30A9CCA1-0000-C116-8DCE-E30899269CE6}": {
    "fuente": "SMV",
@@ -189,11 +179,6 @@
    "t": "2026-11-10T16:55:00-05:00",
    "ticker": "CVERDEC1"
   },
-  "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={90E18EA1-0000-C01C-9F94-D429E50C3CFF}": {
-   "fuente": "SMV",
-   "t": "2026-10-30T17:14:00-05:00",
-   "ticker": "SCCO"
-  },
   "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={A0ADF0A1-0000-C113-83D4-EF1E416D5650}": {
    "fuente": "SMV",
    "t": "2026-11-18T17:00:00-05:00",
@@ -213,11 +198,6 @@
    "fuente": "SMV",
    "t": "2026-11-06T14:18:00-05:00",
    "ticker": "CVERDEC1"
-  },
-  "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={D0978DA1-0000-C312-9384-13F6952D6E54}": {
-   "fuente": "SMV",
-   "t": "2026-10-30T11:14:00-05:00",
-   "ticker": "MINSURI1"
   },
   "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={E0380FA2-0000-CB2F-893C-3789CC8D7D97}": {
    "fuente": "SMV",
