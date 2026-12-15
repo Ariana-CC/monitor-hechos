@@ -5,7 +5,9 @@
   "SQM",
   "VAPORES"
  ],
- "fallas": {},
+ "fallas": {
+  "CMF": 1
+ },
  "fuentes_iniciadas": [
   "BVL",
   "CMF",
@@ -48,11 +50,6 @@
    "fuente": "BVL",
    "t": "2026-11-18T17:05:04-05:00",
    "ticker": "BVN"
-  },
-  "BVL:https://documents.bvl.com.pe/hhii/B20027/20261105160101/CARTAB200279549520261105153817.PDF": {
-   "fuente": "BVL",
-   "t": "2026-11-05T16:05:11-05:00",
-   "ticker": "SPCC"
   },
   "BVL:https://documents.bvl.com.pe/hhii/B20027/20261214200201/HDEI32SPCC324532FIRMA32EP32CONTRATO32GL6562026.PDF": {
    "fuente": "BVL",
@@ -139,11 +136,6 @@
    "t": "2026-11-20T10:20:31.115566-05:00",
    "ticker": "VAPORES"
   },
-  "SMV:SOUTHERN PERU COPPER CORPORATION, SUCURSAL DEL PERU:202611051601": {
-   "fuente": "SMV",
-   "t": "2026-11-05T16:01:00-05:00",
-   "ticker": "SPCC"
-  },
   "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={209F61A2-0000-C11A-AF50-1F1634BD9E99}": {
    "fuente": "SMV",
    "t": "2026-12-10T15:21:00-05:00",
@@ -158,11 +150,6 @@
    "fuente": "SMV",
    "t": "2026-11-12T08:32:00-05:00",
    "ticker": "MINSURI1"
-  },
-  "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={4084ADA1-0000-C116-9E3B-730E4D5FC33B}": {
-   "fuente": "SMV",
-   "t": "2026-11-05T16:01:00-05:00",
-   "ticker": "SPCC"
   },
   "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={7076C7A1-0000-C21D-A0BB-85330D3583DD}": {
    "fuente": "SMV",
