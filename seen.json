@@ -5,7 +5,9 @@
   "SQM",
   "VAPORES"
  ],
- "fallas": {},
+ "fallas": {
+  "CMF": 1
+ },
  "fuentes_iniciadas": [
   "BVL",
   "CMF",
@@ -52,6 +54,11 @@
   "BVL:https://documents.bvl.com.pe/hhii/B20027/20261105160101/CARTAB200279549520261105153817.PDF": {
    "fuente": "BVL",
    "t": "2026-11-05T16:05:11-05:00",
+   "ticker": "SPCC"
+  },
+  "BVL:https://documents.bvl.com.pe/hhii/B20027/20261214200201/HDEI32SPCC324532FIRMA32EP32CONTRATO32GL6562026.PDF": {
+   "fuente": "BVL",
+   "t": "2026-12-14T20:08:31-05:00",
    "ticker": "SPCC"
   },
   "BVL:https://documents.bvl.com.pe/hhii/CM0006/20261106141801/FCX323Q3220263210Q.PDF": {
@@ -163,6 +170,11 @@
    "fuente": "SMV",
    "t": "2026-11-10T16:55:00-05:00",
    "ticker": "CVERDEC1"
+  },
+  "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={803977A2-0000-C11E-858E-E95017FC3CA9}": {
+   "fuente": "SMV",
+   "t": "2026-12-14T20:03:00-05:00",
+   "ticker": "SPCC"
   },
   "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={8076C7A1-0000-CB11-861F-4DCA05FDB2ED}": {
    "fuente": "SMV",
