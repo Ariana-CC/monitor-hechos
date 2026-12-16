@@ -5,7 +5,9 @@
   "SQM",
   "VAPORES"
  ],
- "fallas": {},
+ "fallas": {
+  "CMF": 1
+ },
  "fuentes_iniciadas": [
   "BVL",
   "CMF",
@@ -54,16 +56,6 @@
    "t": "2026-12-14T20:08:31-05:00",
    "ticker": "SPCC"
   },
-  "BVL:https://documents.bvl.com.pe/hhii/CM0006/20261106141801/FCX323Q3220263210Q.PDF": {
-   "fuente": "BVL",
-   "t": "2026-11-06T14:25:29-05:00",
-   "ticker": "CVERDEC1"
-  },
-  "BVL:https://documents.bvl.com.pe/hhii/CM0006/20261106141801/FCX323Q3220263210Q32CARTA.DOCX": {
-   "fuente": "BVL",
-   "t": "2026-11-06T14:25:29-05:00",
-   "ticker": "CVERDEC1"
-  },
   "BVL:https://documents.bvl.com.pe/hhii/CM0006/20261110165501/FCX32261110323Q202632ESP32CARTA.DOCX": {
    "fuente": "BVL",
    "t": "2026-11-10T17:01:54-05:00",
@@ -82,6 +74,21 @@
   "BVL:https://documents.bvl.com.pe/hhii/CM0006/20261124152101/FCX323Q3220263210Q32VERSI211N32ESPA209OL.PDF": {
    "fuente": "BVL",
    "t": "2026-11-24T15:27:10-05:00",
+   "ticker": "CVERDEC1"
+  },
+  "BVL:https://documents.bvl.com.pe/hhii/CM0006/20261216171301/FCX3226121632CARTA.DOCX": {
+   "fuente": "BVL",
+   "t": "2026-12-16T17:19:24-05:00",
+   "ticker": "CVERDEC1"
+  },
+  "BVL:https://documents.bvl.com.pe/hhii/CM0006/20261216171301/FCX9526121632ENG.PDF": {
+   "fuente": "BVL",
+   "t": "2026-12-16T17:19:24-05:00",
+   "ticker": "CVERDEC1"
+  },
+  "BVL:https://documents.bvl.com.pe/hhii/CM0006/20261216171301/FCX9526121632ESP.PDF": {
+   "fuente": "BVL",
+   "t": "2026-12-16T17:19:24-05:00",
    "ticker": "CVERDEC1"
   },
   "CMF:2026110745629": {
@@ -169,19 +176,24 @@
    "t": "2026-11-18T17:00:00-05:00",
    "ticker": "BVN"
   },
-  "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={C04CB2A1-0000-CE12-8447-66D2418C7552}": {
+  "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={B0EB80A2-0000-C612-BAC1-9DB041E14F04}": {
    "fuente": "SMV",
-   "t": "2026-11-06T14:18:00-05:00",
+   "t": "2026-12-16T17:13:00-05:00",
+   "ticker": "CVERDEC1"
+  },
+  "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={B0EB80A2-0000-CA3A-9DBE-3B1ECA1F3BA3}": {
+   "fuente": "SMV",
+   "t": "2026-12-16T17:13:00-05:00",
+   "ticker": "CVERDEC1"
+  },
+  "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={C0EB80A2-0000-C121-A17D-FC3E40BC0C3D}": {
+   "fuente": "SMV",
+   "t": "2026-12-16T17:13:00-05:00",
    "ticker": "CVERDEC1"
   },
   "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={D0380FA2-0000-C01B-BFBA-83B29733FD9E}": {
    "fuente": "SMV",
    "t": "2026-11-24T15:21:00-05:00",
-   "ticker": "CVERDEC1"
-  },
-  "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={D04CB2A1-0000-C211-8749-EB85427BF304}": {
-   "fuente": "SMV",
-   "t": "2026-11-06T14:18:00-05:00",
    "ticker": "CVERDEC1"
   },
   "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={E0380FA2-0000-CB2F-893C-3789CC8D7D97}": {
