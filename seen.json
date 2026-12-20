@@ -5,7 +5,9 @@
   "SQM",
   "VAPORES"
  ],
- "fallas": {},
+ "fallas": {
+  "CMF": 1
+ },
  "fuentes_iniciadas": [
   "BVL",
   "CMF",
@@ -38,11 +40,6 @@
    "fuente": "BVL",
    "t": "2026-12-14T09:08:13-05:00",
    "ticker": "MINSURI1"
-  },
-  "BVL:https://documents.bvl.com.pe/hhii/B20003/20261110074001/INVESTOR32DAY322026.PDF": {
-   "fuente": "BVL",
-   "t": "2026-11-10T07:46:44-05:00",
-   "ticker": "BVN"
   },
   "BVL:https://documents.bvl.com.pe/hhii/B20003/20261118170001/HI324532UPGRADE32SP.PDF": {
    "fuente": "BVL",
@@ -208,11 +205,6 @@
    "fuente": "SMV",
    "t": "2026-12-14T09:03:00-05:00",
    "ticker": "MINSURI1"
-  },
-  "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={F079C5A1-0000-CC14-B470-4D04E9BF645C}": {
-   "fuente": "SMV",
-   "t": "2026-11-10T07:40:00-05:00",
-   "ticker": "BVN"
   }
  }
 }
