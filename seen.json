@@ -5,7 +5,9 @@
   "SQM",
   "VAPORES"
  ],
- "fallas": {},
+ "fallas": {
+  "CMF": 1
+ },
  "fuentes_iniciadas": [
   "BVL",
   "CMF",
@@ -48,16 +50,6 @@
    "fuente": "BVL",
    "t": "2026-12-14T20:08:31-05:00",
    "ticker": "SPCC"
-  },
-  "BVL:https://documents.bvl.com.pe/hhii/CM0006/20261110165501/FCX32261110323Q202632ESP32CARTA.DOCX": {
-   "fuente": "BVL",
-   "t": "2026-11-10T17:01:54-05:00",
-   "ticker": "CVERDEC1"
-  },
-  "BVL:https://documents.bvl.com.pe/hhii/CM0006/20261110165501/FCX322611103245323Q32202632ESPA209OL.PDF": {
-   "fuente": "BVL",
-   "t": "2026-11-10T17:01:54-05:00",
-   "ticker": "CVERDEC1"
   },
   "BVL:https://documents.bvl.com.pe/hhii/CM0006/20261124152101/FCX323Q3220263210Q32CARTA32ESP.PDF": {
    "fuente": "BVL",
@@ -149,20 +141,10 @@
    "t": "2026-11-12T08:32:00-05:00",
    "ticker": "MINSURI1"
   },
-  "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={7076C7A1-0000-C21D-A0BB-85330D3583DD}": {
-   "fuente": "SMV",
-   "t": "2026-11-10T16:55:00-05:00",
-   "ticker": "CVERDEC1"
-  },
   "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={803977A2-0000-C11E-858E-E95017FC3CA9}": {
    "fuente": "SMV",
    "t": "2026-12-14T20:03:00-05:00",
    "ticker": "SPCC"
-  },
-  "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={8076C7A1-0000-CB11-861F-4DCA05FDB2ED}": {
-   "fuente": "SMV",
-   "t": "2026-11-10T16:55:00-05:00",
-   "ticker": "CVERDEC1"
   },
   "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={A0ADF0A1-0000-C113-83D4-EF1E416D5650}": {
    "fuente": "SMV",
