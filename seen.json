@@ -5,9 +5,7 @@
   "SQM",
   "VAPORES"
  ],
- "fallas": {
-  "CMF": 1
- },
+ "fallas": {},
  "fuentes_iniciadas": [
   "BVL",
   "CMF",
@@ -16,11 +14,6 @@
  ],
  "heartbeat": "2026-11-27T13:10:33.664889-05:00",
  "vistos": {
-  "BVL:https://documents.bvl.com.pe/hhii/A20032/20261111170901/POSICION32MENSUAL32DE32DERIVADOS.PDF": {
-   "fuente": "BVL",
-   "t": "2026-11-11T17:17:17-05:00",
-   "ticker": "MINSURI1"
-  },
   "BVL:https://documents.bvl.com.pe/hhii/A20032/20261112083201/CIA200322026TC301.PDF": {
    "fuente": "BVL",
    "t": "2026-11-12T08:37:31-05:00",
