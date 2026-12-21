@@ -5,7 +5,9 @@
   "SQM",
   "VAPORES"
  ],
- "fallas": {},
+ "fallas": {
+  "CMF": 1
+ },
  "fuentes_iniciadas": [
   "BVL",
   "CMF",
@@ -127,11 +129,6 @@
   "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={209F61A2-0000-C11A-AF50-1F1634BD9E99}": {
    "fuente": "SMV",
    "t": "2026-12-10T15:21:00-05:00",
-   "ticker": "MINSURI1"
-  },
-  "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={30A9CCA1-0000-C116-8DCE-E30899269CE6}": {
-   "fuente": "SMV",
-   "t": "2026-11-11T17:09:00-05:00",
    "ticker": "MINSURI1"
   },
   "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={30F6CFA1-0000-C61C-8FAC-8348DB8C6638}": {
