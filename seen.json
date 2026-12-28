@@ -39,6 +39,11 @@
    "t": "2026-12-14T20:08:31-05:00",
    "ticker": "SPCC"
   },
+  "BVL:https://documents.bvl.com.pe/hhii/B20027/20261228151301/GL4568845202632HDEI32SPCC.PDF": {
+   "fuente": "BVL",
+   "t": "2026-12-28T15:18:37-05:00",
+   "ticker": "SPCC"
+  },
   "BVL:https://documents.bvl.com.pe/hhii/CM0006/20261124152101/FCX323Q3220263210Q32CARTA32ESP.PDF": {
    "fuente": "BVL",
    "t": "2026-11-24T15:27:10-05:00",
@@ -113,6 +118,11 @@
    "fuente": "EEFF",
    "t": "2026-11-20T10:20:31.115566-05:00",
    "ticker": "VAPORES"
+  },
+  "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={004ABEA2-0000-C314-BCFE-BD0F152A7B65}": {
+   "fuente": "SMV",
+   "t": "2026-12-28T15:13:00-05:00",
+   "ticker": "SPCC"
   },
   "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={209F61A2-0000-C11A-AF50-1F1634BD9E99}": {
    "fuente": "SMV",
