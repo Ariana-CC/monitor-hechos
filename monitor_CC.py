@@ -60,8 +60,6 @@ EMPRESAS = [
      "keywords": ["MINSUR"], "bvl_rpj": "A20032"},
     {"ticker": "SCCO", "nombre": "Southern Copper Corporation",
      "keywords": ["SOUTHERN COPPER"], "bvl_rpj": "B60052"},
-    {"ticker": "SPCC", "nombre": "Southern Peru Copper (Sucursal del Perú)",
-     "keywords": ["SOUTHERN PERU"], "bvl_rpj": "B20027"},
 ]
 
 # Chile (CMF): se compara con la razón social EXACTA que figura en la CMF,
